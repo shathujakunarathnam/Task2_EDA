@@ -1,0 +1,41 @@
+CODEALPHA BOOKS EXPLORATORY DATA ANALYSIS
+=============================================
+
+1. DATASET STRUCTURE
+Total rows before cleaning: 100
+Total rows after cleaning: 100
+Total columns: 5
+Column names: Book Name, Price, Rating, Availability, Book Link
+
+2. DATA QUALITY
+Duplicate rows found: 0
+Missing values:
+Book Name       0
+Price           0
+Rating          0
+Availability    0
+Book Link       0
+
+3. PRICE ANALYSIS
+Average book price: £34.56
+Median book price: £34.78
+Highest-priced book: The Death of Humanity: and the Case for Life (£58.11)
+Lowest-priced book: Patience (£10.16)
+
+4. RATING ANALYSIS
+Most common rating: One
+
+Average price by rating:
+Rating Number
+1    35.519545
+2    35.909474
+3    36.839091
+4    33.981667
+5    30.012105
+
+5. RELATIONSHIP ANALYSIS
+Correlation between price and rating: -0.122
+
+6. CONCLUSION
+The dataset was inspected for missing values, duplicates, price patterns and rating patterns.
+Book prices vary across the dataset, and the relationship between price and rating can be understood using the calculated correlation and visualizations.
